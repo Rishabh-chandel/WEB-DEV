@@ -1,0 +1,24 @@
+const express = require("express");
+const app = express();
+
+const PORT = process.env.PORT || 8000;
+
+app.get("/", (req, res) => {
+    return res.json({ message: "Hey, I am nodejs in container" });
+});
+
+app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+});
+
+
+
+
+
+
+
+
+
+
+// docker build -t node-docker-app .
+// docker run -p 4000:8000 node-docker-app
